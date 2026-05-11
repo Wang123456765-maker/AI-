@@ -1,1 +1,8 @@
 node_modules
+.next/
+out/
+dist/
+.idea/
+*.log
+.env.local
+.DS_Store
