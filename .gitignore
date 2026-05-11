@@ -1,1 +1,8 @@
 node_modules
+.next
+dist
+out
+.idea
+electron/dist
+.env.local
+.DS_Store
